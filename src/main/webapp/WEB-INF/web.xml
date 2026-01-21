@@ -1,0 +1,11 @@
+<web-app>
+<display-name>Archetype Created Web Application</display-name>
+<servlet>
+<servlet-name>profile</servlet-name>
+<servlet-class>org.springframework.web.servlet.DispatcherServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+<url-pattern>/</url-pattern>
+<servlet-name>profile</servlet-name>
+</servlet-mapping>
+</web-app>
